@@ -1,5 +1,34 @@
 # @copilotkitnext/node-express
 
+## 1.52.1
+
+### Patch Changes
+
+- @copilotkitnext/agent@1.52.1
+- @copilotkitnext/runtime@1.52.1
+
+## 1.52.1-next.1
+
+### Patch Changes
+
+- @copilotkitnext/agent@1.52.1-next.1
+- @copilotkitnext/runtime@1.52.1-next.1
+
+## 1.52.1-next.0
+
+### Patch Changes
+
+- @copilotkitnext/agent@1.52.1-next.0
+- @copilotkitnext/runtime@1.52.1-next.0
+
+## 1.52.0
+
+### Patch Changes
+
+- Updated dependencies [ef0f539]
+  - @copilotkitnext/runtime@1.52.0
+  - @copilotkitnext/agent@1.52.0
+
 ## 1.52.0-next.8
 
 ### Patch Changes
